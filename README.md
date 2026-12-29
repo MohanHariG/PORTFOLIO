@@ -1,25 +1,30 @@
 # Mohan Hari G — Cloud Engineer Portfolio
 
-A responsive, single-page portfolio built with HTML, CSS and vanilla JavaScript.
+A responsive React portfolio built with Vite, custom CSS and GitHub Pages.
 
-## Live website
-After GitHub Pages is enabled, the site will be available at:
-https://mohanharig.github.io/PORTFOLIO/
+## Development
+```bash
+npm install
+npm run dev
+```
 
-## Deploy
-This repository includes a GitHub Actions workflow at `.github/workflows/deploy.yml`. It deploys the repository to GitHub Pages whenever code is pushed to `main`.
+## Production build
+```bash
+npm run build
+npm run preview
+```
 
-If Pages has not been enabled for this repository yet:
-1. Open **Settings → Pages**.
-2. Under **Build and deployment**, choose **GitHub Actions** as the source.
-3. The workflow will deploy automatically on the next push (or run it from the Actions tab).
+## Deployment
+The GitHub Actions workflow builds the React application and deploys the generated `dist/` directory to GitHub Pages on every push to `main`.
 
-## Built with
-- HTML5, CSS3 and vanilla JavaScript
-- Responsive layout and accessible navigation
-- GitHub Actions + GitHub Pages
+Live site: https://mohanharig.github.io/PORTFOLIO/
 
-## Contact
+## Stack
+- React 18
+- Vite
+- Custom responsive CSS with cloud-network background
+- GitHub Actions and GitHub Pages
+
+## Profile
 - GitHub: https://github.com/MohanHariG
 - LinkedIn: https://www.linkedin.com/in/mohanharig/
-- Email: gmohanhari4@gmail.com
