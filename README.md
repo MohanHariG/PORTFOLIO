@@ -4,7 +4,7 @@ A responsive, single-page portfolio built with HTML, CSS and vanilla JavaScript.
 
 ## Live website
 After GitHub Pages is enabled, the site will be available at:
-https://mohanh arig.github.io/PORTFOLIO/
+https://mohanharig.github.io/PORTFOLIO/
 
 ## Deploy
 This repository includes a GitHub Actions workflow at `.github/workflows/deploy.yml`. It deploys the repository to GitHub Pages whenever code is pushed to `main`.
